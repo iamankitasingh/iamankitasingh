@@ -1,29 +1,194 @@
-<h1 align="center">Hi 👋, I'm Ankita Singh</h1>
-<h3 align="center">A passionate backend developer from India</h3>
+<h1 align="center">
+Hi 👋, I'm Ankita Singh
+</h1>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=iamankitasingh&label=Profile%20views&color=0e75b6&style=flat" alt="iamankitasingh" /> </p>
+<h3 align="center">
+Senior Software Engineer | Java Backend Developer | Microservices | Spring Boot | Banking & FinTech
+</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=iamankitasingh" alt="iamankitasingh" /></a> </p>
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+Microservices+Expert;Banking+%7C+Payments+%7C+FinTech;AWS+%7C+Kafka+%7C+Docker+%7C+Kubernetes;Always+Learning+New+Technologies" />
+</p>
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-
-# 💫 About Me:
-I'm currently working on Microservices Project and last project was based on banking domain<br>I'm currently learning cloud technologies
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/iam_ankitasingh_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ankita-singh-7631011ba) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Scala](https://img.shields.io/badge/scala-%23DC322F.svg?style=for-the-badge&logo=scala&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=iamankitasingh&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=iamankitasingh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=iamankitasingh&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=iamankitasingh&label=Profile%20Views&color=blue&style=flat-square"/>
+<img src="https://img.shields.io/github/followers/iamankitasingh?label=Followers&style=flat-square"/>
+<img src="https://img.shields.io/github/stars/iamankitasingh?label=Stars&style=flat-square"/>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=iamankitasingh&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 👩‍💻 About Me
+
+💼 Senior Software Engineer with **5+ years of experience**
+
+🏦 Currently working on **Banking Domain** applications
+
+⚙️ Building scalable **Java 17/21 Microservices**
+
+🚀 Experienced with **100+ Microservices Architecture**
+
+☁️ Cloud & DevOps enthusiast
+
+🤖 Exploring **Generative AI**, **OpenAI APIs**, and **LLM Integration**
+
+🌱 Currently learning
+
+- Kubernetes
+- AWS Advanced Services
+- System Design
+- AI Engineering
+- Platform Engineering
+
+---
+
+# 💼 Experience
+
+✔ Banking Domain
+
+✔ Payments Domain
+
+✔ FinTech
+
+✔ Telecom
+
+✔ Enterprise Applications
+
+---
+
+# 🚀 Tech Stack
+
+## Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-blue?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge&logo=javascript)
+
+---
+
+## Backend
+
+![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot)
+![Spring MVC](https://img.shields.io/badge/SpringMVC-success?style=for-the-badge)
+![Spring Security](https://img.shields.io/badge/SpringSecurity-success?style=for-the-badge)
+![Hibernate](https://img.shields.io/badge/Hibernate-brown?style=for-the-badge)
+![JPA](https://img.shields.io/badge/JPA-red?style=for-the-badge)
+
+---
+
+## Microservices
+
+![Kafka](https://img.shields.io/badge/Kafka-black?style=for-the-badge&logo=apachekafka)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-orange?style=for-the-badge)
+![REST API](https://img.shields.io/badge/REST-API-blue?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/Swagger-green?style=for-the-badge&logo=swagger)
+
+---
+
+## Databases
+
+![Oracle](https://img.shields.io/badge/Oracle-red?style=for-the-badge&logo=oracle)
+![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-green?style=for-the-badge&logo=mongodb)
+
+---
+
+## Frontend
+
+![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript)
+![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
+
+---
+
+## DevOps & Cloud
+
+![AWS](https://img.shields.io/badge/AWS-orange?style=for-the-badge&logo=amazonaws)
+![Docker](https://img.shields.io/badge/Docker-blue?style=for-the-badge&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-blue?style=for-the-badge&logo=kubernetes)
+![Jenkins](https://img.shields.io/badge/Jenkins-red?style=for-the-badge&logo=jenkins)
+![GitLab CI](https://img.shields.io/badge/GitLabCI-orange?style=for-the-badge&logo=gitlab)
+
+---
+
+## AI & Productivity
+
+- GitHub Copilot
+- ChatGPT
+- Claude Code
+- OpenAI APIs
+- Prompt Engineering
+
+---
+
+# 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ankita-singh)
+
+[![Instagram](https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram)](https://instagram.com/iam_ankitasingh_)
+
+---
+
+# 📈 GitHub Statistics
+
+![](https://github-readme-stats.vercel.app/api?username=iamankitasingh&show_icons=true&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=iamankitasingh&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=iamankitasingh&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+# 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=iamankitasingh&theme=onedark&margin-w=15&no-frame=true)
+
+---
+
+# 📊 Contribution Graph
+
+![](https://github-readme-activity-graph.vercel.app/graph?username=iamankitasingh&theme=tokyo-night)
+
+---
+
+# 🎯 Current Focus
+
+- Java 21
+- Spring Boot 3
+- Event Driven Architecture
+- Kafka
+- Kubernetes
+- AWS
+- System Design
+- AI Engineering
+- High Performance APIs
+
+---
+
+# 📌 Featured Projects
+
+🔹 Banking Microservices
+
+🔹 Payment Gateway Integration
+
+🔹 Kafka Event Driven System
+
+🔹 REST API Best Practices
+
+🔹 Dockerized Spring Boot Applications
+
+🔹 Kubernetes Deployments
+
+🔹 AI Integrated Java Applications
+
+---
+
+# 💡 Quote
+
+> *"Code for reliability. Design for scalability. Learn continuously."*
+
+---
+
+⭐️ If you like my work, consider following my repositories.
